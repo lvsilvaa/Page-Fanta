@@ -68,4 +68,6 @@ Se quiser trocar ideias ou tiver dúvidas, me chama:
 
     Email: leonardoo.silvaa2012@gmail.com
 
+    https://page-fanta.vercel.app/
+
 Feito com criatividade e uma pitada de laranja!
