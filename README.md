@@ -1,73 +1,58 @@
-# Página Interativa da Fanta
+# Page-Fanta
 
-Este é um projeto de uma **página interativa da Fanta**, criada com foco em animações fluidas, responsividade e interatividade. Utilizei **HTML**, **CSS**, **JavaScript**, a biblioteca **GSAP** com o plugin **ScrollTrigger**, além da personalização com **fontes externas** para um visual moderno e atrativo.
+Landing page interativa com HTML, CSS, JavaScript, GSAP e ScrollTrigger.
 
-## 🚀 Tecnologias Utilizadas
+🔗 **Demo:** https://page-fanta.vercel.app/
 
-- **HTML5**: Estrutura semântica da página
-- **CSS3**: Estilização e responsividade
-- **JavaScript (ES6+)**: Interatividade e comportamento dinâmico
-- **GSAP (GreenSock Animation Platform)**: Animações avançadas
-- **ScrollTrigger (plugin GSAP)**: Animações ativadas por rolagem
-- **Google Fonts / Font-Family personalizada**: Estética e identidade visual
+## Sobre o projeto
 
-## 🧩 Funcionalidades
+A **Page-Fanta** é uma landing page interativa criada como projeto de estudo, com foco em animações fluidas, responsividade e interatividade. A página utiliza animações acionadas pela rolagem e efeitos de parallax para criar uma experiência visual dinâmica.
 
-- ✅ Menu interativo com efeitos animados
-- ✅ Imagens que reagem à rolagem
-- ✅ Transições suaves com GSAP
-- ✅ Efeitos de parallax usando ScrollTrigger
-- ✅ Fontes personalizadas integradas ao layout
-- ✅ Design colorido e vibrante inspirado no universo da Fanta
+> **Aviso:** este é um projeto de estudo, sem vínculo oficial com a marca Fanta ou com a Coca-Cola.
 
+## Funcionalidades
 
-## 📁 Estrutura de Pastas
+- Menu interativo com efeitos animados;
+- Imagens que reagem à rolagem da página;
+- Transições suaves com GSAP;
+- Efeitos de parallax com ScrollTrigger;
+- Fontes personalizadas integradas ao layout;
+- Design colorido e responsivo.
 
-📦fanta-page
-┣ 📂assets
-┃ ┗ images
-┣ 📂fonts
-┃ ┗ Fonts
-┣ style.css
-┣ script.js
-┣ index.html
-┗ README.md
+## Tecnologias
 
+- HTML
+- CSS
+- JavaScript
+- GSAP
+- ScrollTrigger
 
-## 🔧 Como Rodar Localmente
+## Estrutura do projeto
 
-1. Clone este repositório:
-   ```bash
-   git clone https://github.com/seuusuario/fanta-page.git
+```text
+Page-Fanta/
+├── Assets/
+├── Fonts/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
 
-    Acesse a pasta do projeto:
+## Como executar
 
-    cd fanta-page
+Clone o repositório:
 
-    Abra o arquivo index.html no seu navegador ou use uma extensão como Live Server (VSCode).
+```bash
+git clone https://github.com/lvsilvaa/Page-Fanta.git
+cd Page-Fanta
+```
 
-📌 Requisitos
+Depois, abra o arquivo `index.html` no navegador ou utilize uma extensão de servidor local, como o Live Server.
 
-    Navegador moderno (Chrome, Edge, Firefox)
+## Autor
 
-    Conexão com a internet (para carregar fontes externas, caso não estejam local)
+**Leonardo Silva**
 
-📚 Créditos
-
-    GSAP - GreenSock
-
-    ScrollTrigger
-
-    Google Fonts
-
-📬 Contato
-
-Se quiser trocar ideias ou tiver dúvidas, me chama:
-
-    GitHub: @lvsilvaa
-
-    Email: leonardoo.silvaa2012@gmail.com
-
-    https://page-fanta.vercel.app/
-
-Feito com criatividade e uma pitada de laranja!
+- GitHub: https://github.com/lvsilvaa
+- LinkedIn: https://www.linkedin.com/in/leonardosilva-826083231/
